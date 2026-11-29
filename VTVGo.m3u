@@ -12,7 +12,7 @@ https://vtvgolive-msky.vtvdigital.vn/live_dzones/wtv.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=09ddfe3d63863cafaeb79d0546b098ab:3de0f38dcf014827dfd5bec38743c6a2
-https://vtvgolive-msky.vtvdigital.vn/live_dzones/wtv.smil/manifest.mpd
+https://vtvgolive-msky.vtvdigital.vn/live_dzones/hbo.smil/manifest.mpd
 
 #EXTINF:-1,Cinemax
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
